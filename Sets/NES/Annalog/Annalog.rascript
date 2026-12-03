@@ -888,11 +888,7 @@ function __prg_b1(p, line) => byte(0x6060 + 0x20*p + line*2 + 1)
 
 // --- MAIN DATA -------------------------------------------------------------------
 
-function on_title() => current_music() == MUSIC_TITLE // && current_irq_pointer() == 0xF794
-function on_epilogue() => current_music() == MUSIC_EPILOGUE
-function in_game() => game_time_nonzero() && !on_title() && !on_epilogue()
-
-MAX_MAP_PROGRESS = 243
+MAX_MAP_PROGRESS = 244
 
 MUSIC_NONE = 0x00
 MUSIC_EPILOGUE = 0x08
@@ -1119,6 +1115,10 @@ BOSSES = [
 
 // --- AUX FUNCTIONS  -------------------------------------------------------------------
 
+function on_title() => current_music() == MUSIC_TITLE // && current_irq_pointer() == 0xF794
+function on_epilogue() => current_music() == MUSIC_EPILOGUE
+function in_game() => game_time_nonzero() && !on_title() && !on_epilogue()
+
 // this counts the number of lines of code totalled over a combination of programs
 // checks latest non-empty opcode and uses max_of to choose the correct value
 // produces 17^n non-trivial alt groups, which is too large for 3 programs (4913 groups)
@@ -1176,7 +1176,7 @@ function game_time() => (
 	_timer_x00_00_00() * 21600000
 )
 
-function game_time_nonzero() => dword(0x0750) != 0 && dword(0x0754) != 0
+function game_time_nonzero() => __ornext(dword(0x0750) != 0 || dword(0x0754) != 0)
 
 function circuit_count() => sum_of(range(1,7), i => circuit(i))
 function chip_count() => sum_of(ALL_CHIPS, x => x)
