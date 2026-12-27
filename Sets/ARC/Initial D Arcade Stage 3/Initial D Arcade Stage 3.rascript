@@ -446,7 +446,7 @@ function analysis_wall_contacts() => dword(0x1FB6860)
 //           7=Option # Customization Complete!!
 //           8=Option # Customization Complete!!
 RACE_RESULTS_PTR = 0x1FBB100
-function race_results_screen() => dword(RACE_RESULTS_PTR) // != 0
+function on_race_results_screen() => dword(RACE_RESULTS_PTR) != 0
 function race_results_ptr() => vptr(RACE_RESULTS_PTR)
 
 function tuning_display() => dword(race_results_ptr() + 0x010)
@@ -1047,7 +1047,7 @@ achievement(
     points=10,
     trigger=(
         // showing the correct screen
-        is_racing() == 0 && race_results_screen() == 1 &&
+        is_racing() == 0 && on_race_results_screen() &&
 
         // tuning display is showing "Customization Complete" screen
         prev(tuning_display()) == 7 && tuning_display() == 8
