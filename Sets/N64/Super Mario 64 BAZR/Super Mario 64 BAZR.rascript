@@ -69,16 +69,16 @@ function changed(x) => x != prev(x)
 //          0x03 | Triple Jump
 //          0x04 | Special Triple Jump
 //          0x05 | Beta Triple Jump
-//          0x06 | Backflip/Sideflip
+//          0x06 | Backflip+Sideflip
 //          0x07 | Punch
-//          0x08 | Dive/Kick
+//          0x08 | Dive+Kick
 //          0x09 | Air Jump
-//          0x0a | Rocket Launch
-//          0x0b | Galaxy Spin
-//          0x0c | Clip
-//          0x0d | Crouch/Groundpound
-//          0x0e | Long Jump
-//          0x0f | Totsugeki
+//          0x0A | Rocket Launch
+//          0x0B | Galaxy Spin
+//          0x0C | Clip
+//          0x0D | Crouch+Groundpound
+//          0x0E | Long Jump
+//          0x0F | Totsugeki
 //          0x10 | Balloon
 //          0x11 | BLJ
 //          0x12 | Throw Bomb
@@ -89,12 +89,12 @@ function changed(x) => x != prev(x)
 //          0x17 | Cloud Flower
 //          0x18 | Updraft Wind
 //          0x19 | Breakdance
-//          0x1a | Shoulder Bash
-//          0x1b | Bonk
-//          0x1c | Trip
-//          0x1d | Heal in Ground
-//          0x1e | Health Refill
-//          0x1f | Wing Cap Jump
+//          0x1A | Shoulder Bash
+//          0x1B | Bonk
+//          0x1C | Trip
+//          0x1D | Heal in Ground
+//          0x1E | Health Refill
+//          0x1F | Wing Cap Jump
 //          0x20 | Lose One Health
 //          0x21 | Four of Hearts
 //          0x22 | Mystery Card
@@ -105,12 +105,12 @@ function changed(x) => x != prev(x)
 //          0x27 | Random Teleport
 //          0x28 | Get Ten Coins
 //          0x29 | Levitate
-//          0x2a | Right Arm of the Forbidden One
-//          0x2b | Left Arm of the Forbidden One
-//          0x2c | Right Leg of the Forbidden One
-//          0x2d | Left Leg of the Forbidden One
-//          0x2e | Spawn Work Elevator
-//          0x2f | Hey Stinky!
+//          0x2A | Right Arm of the Forbidden One
+//          0x2B | Left Arm of the Forbidden One
+//          0x2C | Right Leg of the Forbidden One
+//          0x2D | Left Leg of the Forbidden One
+//          0x2E | Spawn Work Elevator
+//          0x2F | Hey Stinky!
 //          0x30 | Rollout
 //          0x31 | Fix All Cards
 //          0x32 | Launch Towards Star
@@ -121,9 +121,13 @@ function changed(x) => x != prev(x)
 //          0x37 | Warp to Spawn
 //          0x38 | Fire Flower
 //          0x39 | Super Jump
-//          0x3a | Button Lock
-//          0x3b | Metal Cap
-//          0x3c | Vanish Cap
+//          0x3A | Button Lock
+//          0x3B | Metal Cap
+//          0x3C | Vanish Cap
+//          0x3D | Yoshi Tongue
+//          0x3E | SMW Spinjump
+//          0x3F | Flutter
+//          0x40 | Bullet Bill
 //          
 //          = Passive =
 //          0x01 | Wallkicks
@@ -135,12 +139,12 @@ function changed(x) => x != prev(x)
 //          0x07 | Speed Up
 //          0x08 | Luigi Physics
 //          0x09 | Goomba Army
-//          0x0a | Bomb Rain
-//          0x0b | Mario Maker Spam
-//          0x0c | High Gravity
-//          0x0d | Low Gravity
-//          0x0e | Speed Down
-//          0x0f | Invisible
+//          0x0A | Bomb Rain
+//          0x0B | Mario Maker Spam
+//          0x0C | High Gravity
+//          0x0D | Low Gravity
+//          0x0E | Speed Down
+//          0x0F | Invisible
 //          0x10 | RNG Manip
 //          0x11 | Button Swap
 //          0x12 | Buttery
@@ -151,16 +155,25 @@ function changed(x) => x != prev(x)
 //          0x17 | 2x Coins
 //          0x18 | No Glasses
 //          0x19 | Sinusoidal Movespeed
-//          0x1a | Cinematic Mode
-//          0x1b | Quake Pro FOV
-//          0x1c | Glue Man
-//          0x1d | Hoverboots
-//          0x1e | No Fall Damage
-//          0x1f | Walkies
+//          0x1A | Cinematic Mode
+//          0x1B | Quake Pro FOV
+//          0x1C | Glue Man
+//          0x1D | Hoverboots
+//          0x1E | No Fall Damage
+//          0x1F | Walkies
 //          0x20 | Pop-up Ads
 //          0x21 | Show Hitboxes
 //          0x22 | Exodia the Forbidden One
-//          0x24 | Hatless
+//          0x23 | Hatless
+//          0x24 | Brittle
+//          0x25 | Delicate
+//          0x26 | Sonic Rings
+//          0x27 | Portrait Mode
+//          0x28 | Mirror Mode
+//          0x29 | Dizzy
+//          0x2A | Yoshi's Shoes
+//          0x2B | Bomb Jacket
+//          0x2C | No Heal
 //          
 //          = Special =
 //          0x01 | Drop to One Health
@@ -172,12 +185,12 @@ function changed(x) => x != prev(x)
 //          0x07 | Trivia Question
 //          0x08 | Where we Droppin'?
 //          0x09 | Mad Piano
-//          0x0a | Troll
-//          0x0b | Mario Choir
-//          0x0c | Pizza Time
-//          0x0d | Snowman Firing Squad
-//          0x0e | Chuckya Foes
-//          0x0f | Pitfall
+//          0x0A | Troll
+//          0x0B | Mario Choir
+//          0x0C | Pizza Time
+//          0x0D | Snowman Firing Squad
+//          0x0E | Chuckya Foes
+//          0x0F | Pitfall
 
 // $04CDA0: [Bitflag]
 //          bit4 | Tutorial Seen (set on tutorial start)
@@ -219,7 +232,7 @@ function completed_deck(i) => bitx(i + 5, 0x04CDA1)
 //          
 //          bit7 | Jolly Roger Bay Card Vault
 function star_ccm(i) => bit(i, 0x04CDA4)
-function vault_jrb() => bit7(0x04CDA4)
+function vault_ccm() => bit7(0x04CDA4)
 
 // $04CDA5: [Bitflag] Jolly Roger Bay - Stars Collected
 //          bit0 | Treasure of the Hidden Cave
@@ -231,7 +244,7 @@ function vault_jrb() => bit7(0x04CDA4)
 //          
 //          bit7 | Whomp's Fortress Card Vault
 function star_jrb(i) => bit(i, 0x04CDA5)
-function vault_wf() => bit7(0x04CDA5)
+function vault_jrb() => bit7(0x04CDA5)
 
 // $04CDA6: [Bitflag] Whomp's Fortress - Stars Collected
 //          bit0 | Chip Off Whomp's Block
@@ -243,7 +256,7 @@ function vault_wf() => bit7(0x04CDA5)
 //          
 //          bit7 | Bob-Omb Battlefield Card Vault
 function star_wf(i) => bit(i, 0x04CDA6)
-function vault_bob() => bit7(0x04CDA6)
+function vault_wf() => bit7(0x04CDA6)
 
 // $04CDA7: [Bitflag] Bob-Omb Battlefield - Stars Collected
 //          bit0 | Big Bob-Omb on the Summit
@@ -253,6 +266,7 @@ function vault_bob() => bit7(0x04CDA6)
 //          bit4 | Mario Wings to the Sky
 //          bit5 | Behind Chain Chomp's Gate
 function star_bob(i) => bit(i, 0x04CDA7)
+function vault_bob() => bit7(0x04CDA7)
 
 // $04CDA8: [Bitflag] Shifting Sand Land - Stars Collected
 //          bit0 | In the Talons of the Big Bird
@@ -264,7 +278,7 @@ function star_bob(i) => bit(i, 0x04CDA7)
 //          
 //          bit7 | Lethal Lava Land Card Vault
 function star_ssl(i) => bit(i, 0x04CDA8)
-function vault_lll() => bit7(0x04CDA8)
+function vault_ssl() => bit7(0x04CDA8)
 
 // $04CDA9: [Bitflag] Lethal Lava Land - Stars Collected
 //          bit0 | Boil the Big Bully
@@ -276,7 +290,7 @@ function vault_lll() => bit7(0x04CDA8)
 //          
 //          bit7 | Hazy Maze Cave Card Vault
 function star_lll(i) => bit(i, 0x04CDA9)
-function vault_hmc() => bit7(0x04CDA9)
+function vault_lll() => bit7(0x04CDA9)
 
 // $04CDAA: [Bitflag] Hazy Maze Cave - Stars Collected
 //          bit0 | Swimming Beast in the Cavern
@@ -288,7 +302,7 @@ function vault_hmc() => bit7(0x04CDA9)
 //          
 //          bit7 | Big Boo's Haunt Card Vault
 function star_hmc(i) => bit(i, 0x04CDAA)
-function vault_bbh() => bit7(0x04CDAA)
+function vault_hmc() => bit7(0x04CDAA)
 
 // $04CDAB: [Bitflag] Big Boo's Haunt - Stars Collected
 //          bit0 | Go on a Ghost Hunt
@@ -300,7 +314,7 @@ function vault_bbh() => bit7(0x04CDAA)
 //          
 //          bit7 | Cool Cool Mountain Card Vault
 function star_bbh(i) => bit(i, 0x04CDAB)
-function vault_ccm() => bit7(0x04CDAB)
+function vault_bbh() => bit7(0x04CDAB)
 
 // $04CDAC: [Bitflag] Tall, Tall Mountain - Stars Collected
 //          bit0 | Scale the Mountain
@@ -312,7 +326,7 @@ function vault_ccm() => bit7(0x04CDAB)
 //          
 //          bit7 | Wet-Dry World Card Vault
 function star_ttm(i) => bit(i, 0x04CDAC)
-function vault_wdw() => bit7(0x04CDAC)
+function vault_ttm() => bit7(0x04CDAC)
 
 // $04CDAD: [Bitflag] Wet-Dry World - Stars Collected
 //          bit0 | Top o' the World
@@ -324,7 +338,7 @@ function vault_wdw() => bit7(0x04CDAC)
 //          
 //          bit7 | Snowman's Land Card Vault
 function star_wdw(i) => bit(i, 0x04CDAD)
-function vault_sl() => bit7(0x04CDAD)
+function vault_wdw() => bit7(0x04CDAD)
 
 // $04CDAE: [Bitflag] Snowman's Land - Stars Collected
 //          bit0 | Snowman's Big Head
@@ -334,14 +348,7 @@ function vault_sl() => bit7(0x04CDAD)
 //          bit4 | Shell Shreddin' for Red Coins
 //          bit5 | Into the Igloo
 function star_sl(i) => bit(i, 0x04CDAE)
-
-// $04CDAF: [Bitflag]
-//          bit7 | Shifting Sand Land Card Vault
-function vault_ssl() => bit7(0x04CDAF)
-
-// $04CDB0: [Bitflag]
-//          bit7 | Rainbow Ride Card Vault
-function vault_rr() => bit7(0x04CDB0)
+function vault_sl() => bit7(0x04CDAE)
 
 // $04CDB1: [Bitflag] Rainbow Ride - Stars Collected
 //          bit0 | Cruiser Crossing the Rainbow
@@ -353,7 +360,7 @@ function vault_rr() => bit7(0x04CDB0)
 //          
 //          bit7 | Tick Tock Clock Card Vault
 function star_rr(i) => bit(i, 0x04CDB1)
-function vault_ttc() => bit7(0x04CDB1)
+function vault_rr() => bit7(0x04CDB1)
 
 // $04CDB2: [Bitflag] Tick Tock Clock - Stars Collected
 //          bit0 | Roll Into the Cage
@@ -365,7 +372,7 @@ function vault_ttc() => bit7(0x04CDB1)
 //          
 //          bit7 | Tiny-Huge Island Card Vault
 function star_ttc(i) => bit(i, 0x04CDB2)
-function vault_thi() => bit7(0x04CDB2)
+function vault_ttc() => bit7(0x04CDB2)
 
 // $04CDB3: [Bitflag] Tiny-Huge Island - Stars Collected
 //          bit0 | Pluck the Piranha Flower
@@ -377,7 +384,7 @@ function vault_thi() => bit7(0x04CDB2)
 //          
 //          bit7 | Tall, Tall Mountain Card Vault
 function star_thi(i) => bit(i, 0x04CDB3)
-function vault_ttm() => bit7(0x04CDB3)
+function vault_thi() => bit7(0x04CDB3)
 
 // $04CE5A: [8-bit] Current Hub Painting
 //          0x00 | Bob-omb Battlefield
@@ -407,7 +414,7 @@ function total_wins() => byte(0x04CE67)
 
 // $04CF4A: [8-bit] Resetti Tracker - Number of Encounters
 //          (increments on encounter start)
-function resetti_encounters() => byte(0x04CF4A)
+function resetti_encounters() => byte(0x04cf5a)
 
 // $270564: {1.0.3} [40 Bytes, 8 Bytes per card] {montyMoleCards}
 //          +0x00 | [8-bit] Max Uses
@@ -460,16 +467,19 @@ function witch_dialog() => word(0x270616)
 function painting_reroll_cost() => word(0x27061A)
 
 // $27062F: {1.0.3} [8-bit] Free Rerolls Cheat Active {freeRerollsCheat}
-function cheat_free_rerolls() => byte(0x27062F) != 0
+// $278a8b: {2.0.1} [8-bit] Cheat Active - Free Re-rolls {freeRerollsCheat}
+function cheat_free_rerolls() => byte(0x278a8b) != 0
 
 // $2706B6: {1.0.3} [8-bit] Green Demon Unnerf Active {unnerfGD}
-function cheat_green_demon_unnerf() => byte(0x2706B6) != 0
+// $278b12: {2.0.1} [8-bit] Cheat Active - Disable Green Demon Nerf {unnerfGD}
+function cheat_green_demon_unnerf() => byte(0x278b12) != 0
 
 // $270DA8: {1.0.3} [32-bit] {gGlobalTimer}
 function global_timer() => dword(0x270DA8)
 
 // $270DAE: {1.0.3} [8-bit] {gPaintingPenguinEntered}
-function penguin_entered_painting() => byte(0x270DAE)
+// $2883ed: {2.0.1} [8-bit] {gPaintingPenguinEntered}
+function penguin_entered_painting() => byte(0x2883ed)
 
 // $272F77: {1.0.3} [8-bit] Unlock Alls Cheat Active {unlockAllDecksCheat}
 //          0x00 | Inactive
@@ -480,22 +490,24 @@ function cheat_unlock_all_decks() => byte(0x272F77)
 function pizza_time_active() => byte(0x2734D3)
 
 // $2734D5: {1.0.3} [8-bit] Run Active {gRunActive}
-function run_active() => byte(0x2734D5)
+// $27b7e5: {2.0.1} [8-bit] Run Active {gRunActive}
+function run_active() => byte(0x27b7e5)
 function is_active_run() => run_active() == 1
 
 // $2734D6: {1.0.3} [16-bit] Total Coins Spent {gTotalSpentCoins}
-function total_coins_spent() => word(0x2734D6)
+// $27b7e6: {2.0.1} [16-bit] Total Coins Spent {gTotalCoinsSpent}
+function total_coins_spent() => word(0x27b7e6)
 
 // $2734DA: {1.0.3} [16-bit] Total Coins {gTotalCoins}
-function total_coins() => word(0x2734DA)
+// $27b7ea: {2.0.1} [16-bit] Total Coins {gTotalCoins}
+function total_coins() => word(0x27b7ea)
 
 // $2734DF: {1.0.3} [8-bit] {maxPermaPassives}
 function max_laminated() => byte(0x2734DF)
 
 // $2734E3: {1.0.3} [8-bit] Laminated Card - 1 {gPermaPassives}
-// $2734E2: {1.0.3} [8-bit] Laminated Card - 2 {gPermaPassives}
-// $2734E1: {1.0.3} [8-bit] Laminated Card - 3 {gPermaPassives}
-function laminated_id(i) => byte(0x2734E3 - i)
+// $27b7f3: {2.0.1} [8-bit] Laminated Card - 1 {gPermaPassives}
+function laminated_id(i) => byte(0x27b7f3 - i)
 
 // $2734E7: {1.0.3} [8-bit] Current Passive {gCurrPassive}
 function current_passive() => byte(0x2734E7)
@@ -507,7 +519,8 @@ function _gCourseCompleteCoins() => dword(0x273600)
 function _gCourseDoneMenuTimer() => dword(0x273604)
 
 // $27360B: {1.0.3} [8-bit] {gCourseCompleteCoinsEqual}
-function _gCourseCompleteCoinsEqual() => byte(0x27360B)
+// $28684f: {2.0.1} [8-bit] {gCourseCompleteCoinsEqual}
+function _gCourseCompleteCoinsEqual() => byte(0x28684f)
 
 // $27378A: {1.0.3} [8-bit] Menu Filter Setting
 //          0x01 | All
@@ -516,9 +529,6 @@ function _gCourseCompleteCoinsEqual() => byte(0x27360B)
 //          0x04 | Special
 //          0x05 | Laminated
 function menu_filter() => byte(0x27378A)
-
-// $273792: {1.0.3} [16-bit] Dialogue ID (Vanilla Text) {gDialogID}
-function dialogue_id() => word(0x273792)
 
 // $274A56: {1.0.3} [16-bit] Current Map ID {gCurrLevelNum}
 //          0x04 | Big Boo's Haunt
@@ -539,31 +549,40 @@ function dialogue_id() => word(0x273792)
 //          0x27 | Luigi's Casino
 //          0x28 | Jolly Roger Bay
 //          0x29 | Wet Dry World
-function current_map() => word(0x274A56)
+// $278eee: {2.0.1} [16-bit] Current Map ID {gCurrLevelNum}
+function current_map() => word(0x278eee)
 
 // $27619F: {1.0.3} [8-bit] Cards Left to Draw {remaining_deck_size}
 function remaining_deck() => byte(0x27619F)
 
 // $276278: {1.0.3} [32-bit] Current Costume {gLoadedCostume}
-//          0x00 | Mario
-//          0x01 | Luigi
-//          0x02 | Toad
-//          0x03 | Peach
-//          0x04 | Baby
-//          0x05 | Fallout
-//          0x06 | Pizza
-//          0x07 | May
-//          0x08 | Skeleton
-//          0x09 | ABC
-//          0x0a | Demon
-//          0x0b | Simple
-//          0x0c | Walkies
-//          0x0d | Golden
-//          0x0e | Bowser
-//          0x0f | TAS
-//          0x10 | Chaos
-//          0x11 | (Dev)
-function current_deck() => dword(0x276278)
+// $287cc0: {2.0.1} [32-bit] Current Starter Deck {gLoadedCostume}
+//          0x00 = STARTER_MARIO
+//          0x01 = STARTER_LUIGI
+//          0x02 = STARTER_TOAD
+//          0x03 = STARTER_PEACH
+//          0x04 = STARTER_BABY
+//          0x05 = STARTER_FALLOUT
+//          0x06 = STARTER_PIZZA
+//          0x07 = STARTER_MAY
+//          0x08 = STARTER_SKELETON
+//          0x09 = STARTER_ABC
+//          0x0A = STARTER_DEMON
+//          0x0B = STARTER_SIMPLE
+//          0x0C = STARTER_WALKIES
+//          0x0D = STARTER_GOLD
+//          0x0E = STARTER_BOWSER
+//          0x0F = STARTER_TAS
+//          0x10 = STARTER_CHAOS
+//          0x11 = STARTER_YOSHI
+//          0x12 = STARTER_SONIC
+//          0x13 = STARTER_GLASS
+//          0x14 = STARTER_DIZZY
+//          0x15 = STARTER_WARIO
+//          0x16 = STARTER_BOMB
+//          0x17 = STARTER_IRON
+//          0x18 = STARTER_TEST
+function current_deck() => dword(0x287cc0)
 
 // $27B627: {1.0.3} [8-bit] Big Head Mode Active {bigHeadMode}
 function cheat_big_head_mode() => byte(0x27B627)
@@ -575,13 +594,15 @@ function mission_timer_running() => byte(0x27B62D)
 function pizza_timer() => word(0x27B62E)
 
 // $27B630: {1.0.3} [8-bit] {gCardUsedThisFrame}
-function card_used_this_frame() => byte(0x27B630)
+// $286e6c: {2.0.1} [8-bit] {gCardUsedThisFrame}
+function card_used_this_frame() => byte(0x286e6c)
 
 // $27B631: {1.0.3} [8-bit] {gAirMoveUsed}
 function air_move_used() => byte(0x27B631)
 
 // $27B632: {1.0.3} [16-bit] {gMissionTimer}
-function mission_timer() => word(0x27B632)
+// $286e6e: {2.0.1} [16-bit] {gMissionTimer}
+function mission_timer() => word(0x286e6e)
 
 // $2851A1: {1.0.3} [8-bit] Current/Last Casino Visitor
 //          0x00 | (none)
@@ -618,7 +639,8 @@ function text_box_state() => byte(0x286C6C)
 function current_dialog_id() => byte(0x286C84)
 
 // $287E94: {1.0.3} [16-bit] Current Sub-Map ID
-function current_submap() => word(0x287E94)
+// $292014: {2.0.1} [16-bit] Current Sub-Map ID
+function current_submap() => word(0x292014)
 
 // $2884B4: {1.0.3} [48 Bytes, 8 Bytes per card} Luigi Shop Contents
 //          +0x00 | [8-bit] Max Uses
@@ -663,9 +685,10 @@ function luigi_slot(i) => 0x2884B4 + 0x8*i
 //          --- +0x01 | [8-bit] Uses Left
 //          --- +0x02 | [8-bit] Card ID
 //          --- +0x03 | [8-bit] Type
-function player_hand(i) => 0x28867C + 0x8*i
+// $293048: {2.0.1} [40 Bytes] {PlayerHand}
+function player_hand(i) => 0x293048 + 0x8*i
 
-// $2886A4: {1.0.3} [400 Bytes, 8 Bytes per Card] {MasterDeck}
+// $2886A4: {1.0.3} [400 Bytes, 8 Bytes per Card] Deck {MasterDeck}
 //          +0x00 | [8-bit] Max Uses
 //          +0x01 | [8-bit] Uses Left
 //          +0x02 | [8-bit] Card ID
@@ -675,9 +698,10 @@ function player_hand(i) => 0x28867C + 0x8*i
 //          --- 0x02 | Passive
 //          --- 0x03 | Special
 //          --- 0x05 | Empty
-function full_deck(i) => 0x2886A4 + 0x8*i
+// $293070: {2.0.1} [400 Bytes, 8 Bytes per Card] Deck {MasterDeck}
+function full_deck(i) => 0x293070 + 0x8*i
 
-// $288834: {1.0.3} [400 Bytes, 8 Bytes per Card] Drawn Stack {PlayerDeck}
+// $288834: {1.0.3} [400 Bytes, 8 Bytes per Card] Drawn Deck Stack {PlayerDeck}
 //          (populated on level enter, cards are drawn off the top)
 //          +0x00 | [8-bit] Max Uses
 //          +0x01 | [8-bit] Uses Left
@@ -688,7 +712,8 @@ function full_deck(i) => 0x2886A4 + 0x8*i
 //          --- 0x02 | Passive
 //          --- 0x03 | Special
 //          --- 0x05 | Empty
-function shuffled_deck(i) => 0x288834 + 0x8*i
+// $293200: {2.0.1} [400 Bytes, 8 Bytes per Card] Drawn Deck Stack {PlayerDeck}
+function shuffled_deck(i) => 0x293200 + 0x8*i
 
 // $2B3235: {1.0.3} [8-bit] Sub-Map ID (loading)
 function submap_id() => byte(0x2B3235)
@@ -720,16 +745,19 @@ function mario_position_y() => float(0x2B3294)
 function mario_position_z() => float(0x2B3298)
 
 // $2B32FC: {1.0.3} [16-bit] Stars Obtained (amount)
-function stars_obtained() => word(0x2B32FC)
+// $297978: {2.0.1} [16-bit] Stars Obtained (amount)
+function stars_obtained() => word(0x297978)
 
 // $2B32FE: {1.0.3} [16-bit] Level Coins
-function level_coins() => word(0x2B32FE)
+// $29797a: {2.0.1} [16-bit] Level Coins
+function level_coins() => word(0x29797a)
 
 // $2B3301: {1.0.3} [8-bit] Current HP
 function current_hp() => byte(0x2B3301)
 
 // $2B3302: {1.0.3} [8-bit] Lives - Amount
-function lives_remaining() => byte(0x2B3302)
+// $29797e: {2.0.1} [8-bit] Lives - Amount
+function lives_remaining() => byte(0x29797e)
 
 // $7CD504: {1.0.3} [8 Bytes] Cheat Code Input
 function cheat_code_input() => byte(0x7CD504)
@@ -756,12 +784,12 @@ CARD_NAME = {
 	0x0107: "Punch",
 	0x0108: "Dive/Kick",
 	0x0109: "Air Jump",
-	0x010a: "Rocket Launch",
-	0x010b: "Galaxy Spin",
-	0x010c: "Clip",
-	0x010d: "Crouch",
-	0x010e: "Long Jump",
-	0x010f: "Totsugeki",
+	0x010A: "Rocket Launch",
+	0x010B: "Galaxy Spin",
+	0x010C: "Clip",
+	0x010D: "Crouch",
+	0x010E: "Long Jump",
+	0x010F: "Totsugeki",
 	0x0110: "Balloon",
 	0x0111: "BLJ",
 	0x0112: "Throw Bomb",
@@ -772,12 +800,12 @@ CARD_NAME = {
 	0x0117: "Cloud Flower",
 	0x0118: "Updraft Wind",
 	0x0119: "Breakdance",
-	0x011a: "Shoulder Bash",
-	0x011b: "Bonk",
-	0x011c: "Trip",
-	0x011d: "Heal in Ground",
-	0x011e: "Health Refill",
-	0x011f: "Wing Cap Jump",
+	0x011A: "Shoulder Bash",
+	0x011B: "Bonk",
+	0x011C: "Trip",
+	0x011D: "Heal in Ground",
+	0x011E: "Health Refill",
+	0x011F: "Wing Cap Jump",
 	0x0120: "Lose One Health",
 	0x0121: "Four of Hearts",
 	0x0122: "Mystery Card",
@@ -788,15 +816,15 @@ CARD_NAME = {
 	0x0127: "Random Teleport",
 	0x0128: "Get Ten Coins",
 	0x0129: "Levitate",
-	0x012a: "Exodia R Arm",
-	0x012b: "Exodia L Arm",
-	0x012c: "Exodia R Leg",
-	0x012d: "Exodia L Leg",
-	0x012e: "Work Elevator",
-	0x012f: "Hey Stinky!",
+	0x012A: "Exodia R Arm",
+	0x012B: "Exodia L Arm",
+	0x012C: "Exodia R Leg",
+	0x012D: "Exodia L Leg",
+	0x012E: "Work Elevator",
+	0x012F: "Hey Stinky!",
 	0x0130: "Rollout",
 	0x0131: "Fix All",
-	0x0132: "Launch Towards Star",
+	0x0132: "Launch to Star",
 	0x0133: "All Caps",
 	0x0134: "Hover",
 	0x0135: "Lava Boost",
@@ -804,9 +832,13 @@ CARD_NAME = {
 	0x0137: "Warp to Spawn",
 	0x0138: "Fire Flower",
 	0x0139: "Super Jump",
-	0x013a: "Button Lock",
-	0x013b: "Metal Cap",
-	0x013c: "Vanish Cap",
+	0x013A: "Button Lock",
+	0x013B: "Metal Cap",
+	0x013C: "Vanish Cap",
+	0x013D: "Yoshi Tongue",
+	0x013E: "SMW Spinjump",
+	0x013F: "Flutter",
+	0x0140: "Bullet Bill",
 	
 	// passive cards (0x02)
 	0x0200: "-",
@@ -819,12 +851,12 @@ CARD_NAME = {
 	0x0207: "Speed Up",
 	0x0208: "Luigi Physics",
 	0x0209: "Goomba Army",
-	0x020a: "Bomb Rain",
-	0x020b: "Mario Maker Spam",
-	0x020c: "Hi Grav",
-	0x020d: "Lo Grav",
-	0x020e: "Speed Down",
-	0x020f: "Invisible",
+	0x020A: "Bomb Rain",
+	0x020B: "Mario Maker Spam",
+	0x020C: "Hi Grav",
+	0x020D: "Lo Grav",
+	0x020E: "Speed Down",
+	0x020F: "Invisible",
 	0x0210: "RNG Manip",
 	0x0211: "Button Swap",
 	0x0212: "Buttery",
@@ -835,16 +867,25 @@ CARD_NAME = {
 	0x0217: "2x Coins",
 	0x0218: "No Glasses",
 	0x0219: "Sine Speed",
-	0x021a: "Cinematic Mode",
-	0x021b: "Quake Pro",
-	0x021c: "Glue Man",
-	0x021d: "Hoverboots",
-	0x021e: "No Fall Damage",
-	0x021f: "Walkies",
+	0x021A: "Cinematic Mode",
+	0x021B: "Quake Pro",
+	0x021C: "Glue Man",
+	0x021D: "Hoverboots",
+	0x021E: "No Fall Damage",
+	0x021F: "Walkies",
 	0x0220: "Pop-up Ads",
 	0x0221: "Hitboxes",
 	0x0222: "Exodia",
-	0x0224: "Hatless",
+	0x0223: "Hatless",
+	0x0224: "Brittle",
+	0x0225: "Delicate",
+	0x0226: "Sonic Rings",
+	0x0227: "Portrait Mode",
+	0x0228: "Mirror Mode",
+	0x0229: "Dizzy",
+	0x022A: "Yoshi's Shoes",
+	0x022B: "Bomb Jacket",
+	0x022C: "No Heal",
 	
 	// special cards (0x03)
 	0x0300: "-",
@@ -857,12 +898,12 @@ CARD_NAME = {
 	0x0307: "Trivia Question",
 	0x0308: "Where we Droppin'?",
 	0x0309: "Mad Piano",
-	0x030a: "Troll",
-	0x030b: "Mario Choir",
-	0x030c: "Pizza Time",
-	0x030d: "Snowman Firing Squad",
-	0x030e: "Chuckya Foes",
-	0x030f: "Pitfall",
+	0x030A: "Troll",
+	0x030B: "Mario Choir",
+	0x030C: "Pizza Time",
+	0x030D: "Snowman Firing Squad",
+	0x030E: "Chuckya Foes",
+	0x030F: "Pitfall",
 
 	// empty
 	0x0500: "-",
@@ -925,8 +966,16 @@ DECK_NAME = {
 	0x0e: "Bowser",
 	0x0f: "TAS",
 	0x10: "Chaos",
-	0x11: "*Dev",
+	0x11: "Yoshi",
+	0x12: "Sonic",
+	0x13: "Glass",
+	0x14: "Dizzy",
+	0x15: "Wario",
+	0x16: "Bob-omb",
+	0x17: "Iron",
+	0x18: "*Test",
 }
+ALL_DECKS = range(0x00, 0x17)
 
 STAGE_BOB =  1
 STAGE_WF  =  2
@@ -1239,6 +1288,33 @@ achievement(
 	trigger=is_run_complete() && current_deck() == 0x10
 )
 
+// Complete a run with the Sonic Deck
+achievement(
+	title="The Blue Blur",
+	description="Complete a run with the Sonic Deck",
+	type="win_condition",
+	points=10,
+	trigger=is_run_complete() && current_deck() == 0x12
+)
+
+// Complete a run with the Dizzy Deck
+achievement(
+	title="Fried and Scrambled",
+	description="Complete a run with the Dizzy Deck",
+	type="win_condition",
+	points=25,
+	trigger=is_run_complete() && current_deck() == 0x14
+)
+
+// Complete a run with the Bob-omb Deck
+achievement(
+	title="Traitor Detonator",
+	description="Complete a run with the Bob-omb Deck",
+	type="win_condition",
+	points=10,
+	trigger=is_run_complete() && current_deck() == 0x16
+)
+
 // Collect every star in Bob-omb Battlefield in a single run
 achievement(
 	title="Star Wars",
@@ -1423,6 +1499,17 @@ achievement(
 	)
 )
 
+achievement(
+	title="Gotta Go Fast!",
+	description="Complete a run with the Sonic Deck in under 15 minutes",
+	points=25,
+	trigger=(
+		in_game() && current_deck() == 0x12 &&
+		total_time_f() < 15*60*30 &&
+		trigger_when(is_run_complete())
+	)
+)
+
 // --- LEADERBOARDS -------------------------------------------------------------------
 
 function star_leaderboards(stage, stars)
@@ -1575,7 +1662,7 @@ star_leaderboards(STAGE_RR, [
 	"Somewhere Over the Rainbow",
 ])
 
-for d in range(0x00, 0x10)
+for d in ALL_DECKS
 {
 	leaderboard(
 		title=format("{0} Deck - Fastest Time", DECK_NAME[d]),
